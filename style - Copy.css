@@ -1,0 +1,87 @@
+body{
+font-family: "Prompt", sans-serif;
+background:#f7f4ef;
+margin:0;
+padding:0;
+}
+
+/* Header ร้าน */
+
+.header{
+background:#8B4513;
+color:white;
+padding:20px;
+text-align:center;
+font-size:28px;
+font-weight:bold;
+}
+
+.sub{
+font-size:14px;
+opacity:0.8;
+}
+
+/* container */
+
+.container{
+padding:20px;
+max-width:900px;
+margin:auto;
+}
+
+/* card */
+
+.card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* menu */
+
+.menu{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 0;
+border-bottom:1px solid #eee;
+}
+
+/* button */
+
+button{
+background:#d35400;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#a04000;
+}
+
+/* status */
+
+.pending{
+border-left:6px solid orange;
+}
+
+.cooking{
+border-left:6px solid blue;
+}
+
+.done{
+border-left:6px solid green;
+}
+
+/* dashboard */
+
+.stat{
+font-size:28px;
+font-weight:bold;
+color:#8B4513;
+}
