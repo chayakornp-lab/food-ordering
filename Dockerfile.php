@@ -1,9 +1,10 @@
-FROM php:8.2-cli
+FROM php:8.2-apache
 
-WORKDIR /app
+# ติดตั้ง mysqli
+RUN docker-php-ext-install mysqli
 
-COPY . .
+# copy ไฟล์เข้า container
+COPY . /var/www/html/
 
-EXPOSE 10000
-
-CMD ["php", "-S", "0.0.0.0:10000", "-t", "/app"]
+# เปิด port
+EXPOSE 80
